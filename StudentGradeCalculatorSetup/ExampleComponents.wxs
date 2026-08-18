@@ -1,0 +1,48 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+
+	<Fragment>
+
+		<ComponentGroup Id="AppComponents"
+						Directory="INSTALLFOLDER">
+
+			<Component Id="StudentGradeCalculatorExeComponent">
+				<File Id="StudentGradeCalculatorExe"
+					  Source="StudentGradeCalculator.exe"
+					  KeyPath="yes" />
+			</Component>
+
+			<Component Id="StudentGradeCalculatorDllComponent">
+				<File Id="StudentGradeCalculatorDll"
+					  Source="StudentGradeCalculator.dll"
+					  KeyPath="yes" />
+			</Component>
+
+			<Component Id="StudentGradeCalculatorDepsComponent">
+				<File Id="StudentGradeCalculatorDeps"
+					  Source="StudentGradeCalculator.deps.json"
+					  KeyPath="yes" />
+			</Component>
+
+			<Component Id="StudentGradeCalculatorRuntimeConfigComponent">
+				<File Id="StudentGradeCalculatorRuntimeConfig"
+					  Source="StudentGradeCalculator.runtimeconfig.json"
+					  KeyPath="yes" />
+			</Component>
+
+			<Component Id="GradeLogicDllComponent">
+				<File Id="GradeLogicDll"
+					  Source="GradeLogic.dll"
+					  KeyPath="yes" />
+			</Component>
+
+			<Component Id="ReportFormatterDllComponent">
+				<File Id="ReportFormatterDll"
+					  Source="ReportFormatter.dll"
+					  KeyPath="yes" />
+			</Component>
+
+		</ComponentGroup>
+
+	</Fragment>
+
+</Wix>

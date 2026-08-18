@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GradeLogic/GradeLogic.csproj" Id="8ec5bfe1-7404-48fd-9602-fb86a6c5363c" />
+  <Project Path="ReportFormatter/ReportFormatter.csproj" Id="fd0cb835-ee00-4be0-b917-73a6872833bb" />
+  <Project Path="StudentGradeCalculator/StudentGradeCalculator.csproj" />
+  <Project Path="StudentGradeCalculatorSetup/StudentGradeCalculatorSetup.wixproj" Type="b7dd6f7e-def8-4e67-b5b7-07ef123db6f0" Id="c652b466-0026-47de-88d7-9d298d535a00">
+    <Platform Solution="*|Any CPU" Project="x64" />
+  </Project>
+</Solution>

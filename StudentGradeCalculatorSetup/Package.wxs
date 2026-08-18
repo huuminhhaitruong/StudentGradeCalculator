@@ -1,0 +1,16 @@
+﻿<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+
+	<Package Id="SwinburneStudent.StudentGradeCalculatorSetup"
+			 Name="StudentGradeCalculator"
+			 Manufacturer="SwinburneStudent"
+			 Version="1.0.1">
+
+		<MajorUpgrade DowngradeErrorMessage="!(loc.DowngradeError)" />
+
+		<Feature Id="Main">
+			<ComponentGroupRef Id="AppComponents" />
+		</Feature>
+
+	</Package>
+
+</Wix>
